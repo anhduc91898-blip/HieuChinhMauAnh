@@ -1,0 +1,5 @@
+# Danh sách thư viện cần thiết cho đề tài
+# Lưu ý: Tkinter là thư viện chuẩn đi kèm sẵn với Python.
+Pillow>=10.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
